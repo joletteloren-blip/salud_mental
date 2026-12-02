@@ -2,10 +2,11 @@
 
 ## Este proyecto nació de la necesidad de contar con un espacio propio y accesible para visibilizar la importancia de la salud mental en el día a día. Muchas veces guardamos lo que sentimos o pasamos por alto nuestras emociones; por ello, la idea principal fue diseñar una herramienta digital sencilla que invite a reflexionar sobre cómo nos sentimos, promoviendo el autocuidado y ofreciendo pequeños hábitos saludables al alcance de un clic.
 
-**Autor:** [Jolette Carrasco Lorenzana]  
+**Autor:** Jolette Carrasco Lorenzana 
 **Contacto:** [joletteloren@gmail.com]
 
 ![Vista previa del sistema](https://0201.nccdn.net/1_2/000/000/155/de6/02-640x480.jpg)
+
 ![vista dellink](http://jolettesaludmental.atwebpages.com/)
 
 ## Qué hace el sistema
