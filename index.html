@@ -2,6 +2,12 @@
 <html lang="es">
 
 <head>
+    <!-- 
+         PARÁMETROS / METADATOS DE CONFIGURACIÓN DE LA PÁGINA
+         - Idioma: Español (es)
+         - Codificación: UTF-8
+         - Adaptabilidad: Responsive (viewport width)
+        -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mente Sana | Bienestar emocional</title>
@@ -10,6 +16,11 @@
 
 <body>
 
+    <!-- 
+         BLOQUE: ENCABEZADO Y NAVEGACIÓN
+         Función: Muestra el logotipo del sitio y la barra de 
+         navegación principal para desplazarse entre secciones.
+          -->
     <header class="encabezado">
         <a href="#inicio" class="logo">Mente Sana</a>
 
@@ -24,6 +35,11 @@
 
     <main>
 
+        <!--
+             BLOQUE: SECCIÓN DE INICIO (PRINCIPAL)
+             Función: Presenta el mensaje principal de bienvenida, 
+             un llamado a la acción y una ilustración visual.
+             -->
         <section class="principal" id="inicio">
             <div class="principal-contenido">
                 <p class="etiqueta">TU BIENESTAR ES IMPORTANTE</p>
@@ -47,6 +63,11 @@
             </div>
         </section>
 
+        <!-- 
+             BLOQUE: SECCIÓN DE INFORMACIÓN
+             Función: Define qué es la salud mental a través de 
+             tarjetas informativas sobre bienestar y manejo del estrés.
+              -->
         <section class="seccion" id="informacion">
             <p class="etiqueta">CONÓCETE Y CUÍDATE</p>
 
@@ -86,6 +107,11 @@
             </div>
         </section>
 
+        <!-- 
+             BLOQUE: SECCIÓN DE REGISTRO DE EMOCIONES
+             Función: Contiene el formulario interactivo para que el 
+             usuario envíe su estado de ánimo e intensidad vía POST.
+             -->
         <section class="seccion registro" id="emociones">
             <p class="etiqueta">CONOCE CÓMO TE SIENTES</p>
 
@@ -95,32 +121,39 @@
                 Dedica un momento para reconocer cómo te sientes hoy.
             </p>
 
-          <form action="guardar.php" method="POST">
-    <label>¿Cómo te sientes hoy?</label>
-    <select name="emocion" required>
-        <option value="Tranquilo/a">Tranquilo/a</option>
-        <option value="Feliz">Feliz</option>
-        <option value="Triste">Triste</option>
-        <option value="Ansioso/a">Ansioso/a</option>
-    </select>
+            <form action="guardar.php" method="POST">
+                <!-- Parámetro de selección: Estado emocional actual -->
+                <label for="emocion">¿Cómo te sientes hoy?</label>
+                <select name="emocion" id="emocion" required>
+                    <option value="Tranquilo/a">Tranquilo/a</option>
+                    <option value="Feliz">Feliz</option>
+                    <option value="Triste">Triste</option>
+                    <option value="Ansioso/a">Ansioso/a</option>
+                </select>
 
-    <label>¿Qué intensidad tiene tu emoción?</label>
-    <select name="intensidad" required>
-        <option value="1">1 - Muy baja</option>
-        <option value="2">2 - Baja</option>
-        <option value="3">3 - Media</option>
-        <option value="4">4 - Alta</option>
-        <option value="5">5 - Muy alta</option>
-    </select>
+                <!-- Parámetro de selección: Nivel de intensidad (1 al 5) -->
+                <label for="intensidad">¿Qué intensidad tiene tu emoción?</label>
+                <select name="intensidad" id="intensidad" required>
+                    <option value="1">1 - Muy baja</option>
+                    <option value="2">2 - Baja</option>
+                    <option value="3">3 - Media</option>
+                    <option value="4">4 - Alta</option>
+                    <option value="5">5 - Muy alta</option>
+                </select>
 
-    <button type="submit">Guardar mi registro</button>
-  </form>
+                <button type="submit">Guardar mi registro</button>
+            </form>
 
             <p class="nota">
                 El registro es anónimo; no te preocupes por tu información.
             </p>
         </section>
 
+        <!-- 
+             BLOQUE: SECCIÓN DE CONSEJOS
+             Función: Muestra tarjetas con hábitos y recomendaciones 
+             para fomentar el autocuidado y bienestar diario.
+           -->
         <section class="seccion" id="consejos">
             <p class="etiqueta">PEQUEÑOS HÁBITOS, GRANDES CAMBIOS</p>
 
@@ -153,6 +186,11 @@
             </div>
         </section>
 
+        <!-- 
+             BLOQUE: SECCIÓN DE AYUDA Y SOPORTE
+             Función: Proporciona información de contacto y canales 
+             de apoyo profesional o de emergencia.
+              -->
         <section class="seccion ayuda" id="ayuda">
             <p class="etiqueta">NO ESTÁS SOLO/A</p>
 
@@ -191,6 +229,11 @@
 
     </main>
 
+    <!-- 
+         BLOQUE: PIE DE PÁGINA (FOOTER)
+         Función: Muestra información institucional, créditos del 
+         proyecto escolar y derechos reservados.
+          -->
     <footer>
         <h3>Mente Sana</h3>
         <p>Promoviendo el cuidado y bienestar emocional.</p>
