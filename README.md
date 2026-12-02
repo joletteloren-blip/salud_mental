@@ -2,7 +2,6 @@
 
 **Autor:** [Jolette Carrasco Lorenzana]  
 **Contacto:** [joletteloren@gmail.com]  
-**Link de la página:** [Ver proyecto en línea](http://tu-pagina.atwebpages.com/index.php)
 
 ![Vista previa del sistema](https://0201.nccdn.net/1_2/000/000/155/de6/02-640x480.jpg)
 
@@ -20,7 +19,7 @@
 ## Arquitectura del proyecto
 
 | Archivo | Función principal |
-| :--- | :--- |
+
 | `index.php` | Vista principal que contiene el formulario de registro y la sección de consejos. |
 | `conexion.php` | Establece la conexión segura entre PHP y la base de datos MySQL. |
 | `guardar.php` | Procesa los datos enviados por el formulario y los inserta en la base de datos. |
