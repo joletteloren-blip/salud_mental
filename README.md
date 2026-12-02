@@ -5,7 +5,7 @@
 
 ![Vista previa del sistema](https://0201.nccdn.net/1_2/000/000/155/de6/02-640x480.jpg)
 
-## ¿Qué hace el sistema?
+## Qué hace el sistema
 * **Registro anónimo:** Permite a los usuarios seleccionar cómo se sienten hoy (Tranquilo/a, Feliz, Triste, Ansioso/a) y la intensidad de su emoción sin comprometer su privacidad.
 * **Consejos de salud mental:** Ofrece pequeños hábitos y prácticas recomendadas para el bienestar diario.
 
@@ -15,16 +15,16 @@
 2. **Indica la intensidad:** Califica qué tan fuerte siente dicha emoción en una escala del 1 al 5.
 3. **Guarda tu registro:** Al hacer clic en el botón de envío, los datos se procesan mediante PHP (`guardar.php`) y se almacenan en la base de datos MySQL.
 
-## ¿Cómo funciona el desarrollo?
+## Cómo funciona el desarrollo
 El proyecto está construido utilizando un flujo web clásico basado en formularios HTML, procesamiento con PHP y persistencia en una base de datos relacional. El proceso técnico se divide en las siguientes etapas:
 
-1. **Interfaz de usuario (`index.php`):** 
+1. **Interfaz de usuario (`index.php`):*
    El usuario ingresa a la plataforma y se encuentra con un formulario amigable. Desde ahí selecciona su estado de ánimo actual mediante un menú desplegable y califica la intensidad en una escala del 1 al 5. Esta vista también incluye la sección estática de consejos de bienestar.
 
-2. **Conexión y seguridad (`conexion.php`):** 
+2. **Conexión y seguridad (`conexion.php`):* 
    Una vez que el usuario presiona el botón de envío, el sistema activa un script dedicado exclusivamente a establecer la conexión con el servidor de base de datos MySQL mediante credenciales seguras, asegurando que la comunicación sea estable.
 
-3. **Procesamiento de datos (`guardar.php`):** 
+3. **Procesamiento de datos (`guardar.php`):*
    Este script recibe los datos enviados por el formulario mediante el método correspondiente. Valida la información y construye la sentencia SQL necesaria para insertar el registro del usuario (emoción, intensidad y fecha) dentro de la base de datos de manera automatizada.
 
 
