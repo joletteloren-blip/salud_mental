@@ -1,5 +1,7 @@
 # Sistema de Registro de Emociones y Salud Mental
 
+## Este proyecto nació de la necesidad de contar con un espacio propio y accesible para visibilizar la importancia de la salud mental en el día a día. Muchas veces guardamos lo que sentimos o pasamos por alto nuestras emociones; por ello, la idea principal fue diseñar una herramienta digital sencilla que invite a reflexionar sobre cómo nos sentimos, promoviendo el autocuidado y ofreciendo pequeños hábitos saludables al alcance de un clic.
+
 **Autor:** [Jolette Carrasco Lorenzana]  
 **Contacto:** [joletteloren@gmail.com]
 
