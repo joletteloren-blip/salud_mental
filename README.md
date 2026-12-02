@@ -30,10 +30,10 @@ El proyecto está construido utilizando un flujo web clásico basado en formular
 
 ## Arquitectura del proyecto
 
-* **`index.php`**  Página principal que contiene el formulario de registro y la sección de consejos.
-* **`conexion.php`**  Establece la conexión segura entre PHP y la base de datos MySQL.
-* **`guardar.php`** Procesa los datos enviados por el formulario y los inserta en la base de datos.
-* **`salud_mental.sql`**  Estructura de la base de datos utilizada para almacenar los registros de emociones.
-* **`estilo.css`**  Hoja de estilos para darle diseño, colores y adaptabilidad visual al sitio.
+* **index.php**  Página principal que contiene el formulario de registro y la sección de consejos.
+* **conexion.php**  Establece la conexión segura entre PHP y la base de datos MySQL.
+* **guardar.php** Procesa los datos enviados por el formulario y los inserta en la base de datos.
+* **salud_mental.sql**  Estructura de la base de datos utilizada para almacenar los registros de emociones.
+* **estilo.css**  Hoja de estilos para darle diseño, colores y adaptabilidad visual al sitio.
 
 
