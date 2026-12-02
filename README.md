@@ -4,7 +4,7 @@
 **Contacto:** [joletteloren@gmail.com]  
 **Link de la página:** [Ver proyecto en línea](http://tu-pagina.atwebpages.com/index.php)
 
-![Vista previa del sistema](https://via.placeholder.com/800x400.png?text=Captura+de+tu+sistema+aqui)
+![Vista previa del sistema](https://0201.nccdn.net/1_2/000/000/155/de6/02-640x480.jpg)
 
 ## ¿Qué hace el sistema?
 
