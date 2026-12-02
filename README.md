@@ -7,7 +7,8 @@
 
 ![Vista previa del sistema](https://0201.nccdn.net/1_2/000/000/155/de6/02-640x480.jpg)
 
-![vista dellink](http://jolettesaludmental.atwebpages.com/)
+[Visitar el sistema en línea](http://jolettesaludmental.atwebpages.com/)
+
 
 ## Qué hace el sistema
 * **Registro anónimo:** Permite a los usuarios seleccionar cómo se sienten hoy (Tranquilo/a, Feliz, Triste, Ansioso/a) y la intensidad de su emoción sin comprometer su privacidad.
